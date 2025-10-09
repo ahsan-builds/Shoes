@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "ROBO";
+  src: url("./assets/fonts/ROBO.ttf");
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html,
+body {
+  height: 100%;
+  width: 100%;                  
+  font-family: "ROBO", sans-serif;
+  margin-left: auto;
+  margin-right: auto;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 1770px;
+}
+

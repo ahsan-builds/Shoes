@@ -1,0 +1,58 @@
+.Joining-Container {
+  margin-top: 168px;
+}
+.inside-Container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.Heading {
+  font-size: 102px;
+  max-width: 1241px;
+  text-align: center;
+  line-height: 110px;
+}
+
+.Paragraph {
+  font-size: 30px;
+  text-align: center;
+  text-align: center;
+  line-height: 100%;
+  margin-top: 20px;
+  max-width: 1073px;
+}
+button {
+  padding: 25px;
+  margin-right: 20px;
+  width: 412px;
+  background-color: rgba(117, 163, 4, 1);
+  font-size: 30px;
+  font-weight: 800;
+  margin-top: 141px;
+  border: none;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.4);
+}
+.headers {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: right;
+  margin-right: 62px;
+  position: relative;
+  margin-top: 162px;
+}
+.first {
+  font-size: 70px;
+  letter-spacing: 8px;
+}
+
+.second {
+  position: absolute;
+  top: 106px;
+  right: 10px;
+  font-size: 40px;
+  letter-spacing: 4px;
+}
+.sp {
+  color: rgba(61, 86, 0, 0.26);
+}

@@ -1,0 +1,171 @@
+.shoe-container {
+  height: 100vh;
+  position: relative;
+  padding-left: 68px;
+  padding-right: 68px;
+}
+
+.shoe-cards-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.shoe-headings {
+  display: flex;
+  flex-direction: row-reverse;
+  padding-top: 12px;
+}
+
+.shoe-heading-secondary {
+  position: absolute;
+  top: 11%;
+  font-size: 45px;
+  padding-right: 10px;
+}
+
+.shoe-heading-primary {
+  font-size: 68px;
+  opacity: 20%;
+  font-style: normal;
+}
+
+/* Card1 */
+.shoe-card-1,
+.shoe-card-2,
+.shoe-card-3 {
+  width: 470px;
+  height: 500px;
+  position: relative;
+  background-color: rgba(195, 235, 95, 1);
+  border-top-left-radius: 99.6px;
+}
+
+.shoe-card-image-1 {
+  width: 400px;
+  height: 200px;
+  transform: rotate(-24.51deg);
+  position: absolute;
+  top: 153px;
+  left: 20px;
+}
+
+.shoe-card-title-1 {
+  font-size: 100px;
+  transform: rotate(-36.21deg);
+  position: absolute;
+  top: 140px;
+  left: 20px;
+  letter-spacing: 3px;
+  opacity: 100%;
+  color: rgba(148, 189, 47, 1);
+}
+
+.wishlist-icon-1,
+.wishlist-icon-3 {
+  width: 61px;
+  height: 51px;
+  position: absolute;
+  top: 50px;
+  left: 47px;
+}
+
+.shoe-card-details-1,
+.shoe-card-details-2,
+.shoe-card-details-3 {
+  display: flex;
+  position: absolute;
+  top: 444px;
+  left: 47px;
+  font-size: 22px;
+}
+
+.shoe-card-name-1,
+.shoe-card-name-2,
+.shoe-card-name-3 {
+  max-width: 278px;
+  line-height: 42px;
+  letter-spacing: 0px;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.shoe-add-1,
+.shoe-add-2,
+.shoe-add-3 {
+  height: 70px;
+  width: 70px;
+  border-radius: 100%;
+  background-color: rgba(117, 163, 4, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.add-icon-1,
+.add-icon-2,
+.add-icon-3 {
+  font-size: 25px;
+  color: rgba(179, 225, 64, 1);
+}
+
+.shoe-card-right-1,
+.shoe-card-right-2,
+.shoe-card-right-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+}
+
+/* Card2 */
+
+.shoe-card-image-2 {
+  width: 420px;
+  height: 166px;
+  transform: rotate(-22.51deg);
+  position: absolute;
+  top: 190px;
+  left: 19px;
+}
+
+.shoe-card-title-2 {
+  font-size: 92px;
+  transform: rotate(-33.21deg);
+  position: absolute;
+  top: 120px;
+  left: 19px;
+  letter-spacing: 3px;
+  opacity: 100%;
+  color: rgba(148, 189, 47, 1);
+}
+
+.wishlist-icon-2 {
+  width: 61px;
+  height: 51px;
+  position: absolute;
+  top: 50px;
+  left: 37px;
+}
+/* Card3 */
+
+.shoe-card-image-3 {
+  width: 420px;
+  height: 190px;
+  transform: rotate(-21.51deg);
+  position: absolute;
+  top: 180px;
+  left: 19px;
+}
+
+.shoe-card-title-3 {
+  font-size: 100px;
+  transform: rotate(-36.21deg);
+  position: absolute;
+  top: 140px;
+  left: 13px;
+  letter-spacing: 3px;
+  opacity: 100%;
+  color: rgba(148, 189, 47, 1);
+}

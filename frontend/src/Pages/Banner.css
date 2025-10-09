@@ -1,0 +1,71 @@
+.banner {
+  padding-left: 68px;
+  padding-right: 68px;
+  display: flex;
+  position: relative;
+  height: auto;
+}
+
+.banner-logo {
+  font-size: 285.97039794921875px;
+  color: rgba(148, 189, 47, 1);
+  width: 730px;
+  height: 934;
+}
+
+.img {
+  background-blend-mode: darken;
+  width: 922px;
+  height: 1240px;
+  position: absolute;
+  top: -35px;
+  left: -130px;
+  z-index: 1;
+}
+
+.img-6 {
+  position: absolute;
+  z-index: 0;
+  left: 340px;
+  top: 390px;
+  height: 230px;
+}
+.img-0 {
+  position: absolute;
+  z-index: 2;
+  left: 360px;
+  top: 610px;
+  height: 220px;
+}
+
+.banner-discount-text{
+    display: flex;
+    flex-direction: column;
+    font-size: 55px;
+    letter-spacing: 4px;
+    position: absolute;
+    top: 780px;
+    left:517px ;
+    transform: rotate(50deg);
+}
+
+.banner-discount-percent{
+    font-style: bold;
+    font-size: 90px;
+}
+
+.banner-heading {
+  font-size: 230px;
+  letter-spacing: 10px;
+}
+.dot1 {
+    padding-right: 35px;
+}
+
+.dot2 {
+    padding-left: 40px;
+}
+
+.banner-right-content {
+  position: relative;
+}
